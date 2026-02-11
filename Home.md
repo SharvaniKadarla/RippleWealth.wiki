@@ -20,19 +20,19 @@ Your Project Description goes here.
       <a href="mailto:student pace email id">sk10362n@pace.edu</a>
     </td>
     <td align="center" valign="center">
-      <img src="Link to your teammate photo on github" width="250"><br />
-      <b>Jai Sheel Bhasker Paladugu</b><br />
-      <i>AI / Machine Learning Engineer</i><br />
-      <a href="mailto:student pace email id">jp03982n@pace.edu</a>
+      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/deepalisawant.jpeg" width="250"><br />
+      <b>Deepali Sawant</b><br />
+      <i>Frontend & Visualization Engineer</i><br />
+      <a href="mailto:student pace email id">ds83110n@pace.edu</a>
     </td>
   </tr>
 
   <tr>
     <td align="center" valign="center">
-      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/deepalisawant.jpeg" width="250"><br />
-      <b>Deepali Sawant</b><br />
-      <i>Frontend & Visualization Engineer</i><br />
-      <a href="mailto:student pace email id">ds83110n@pace.edu</a>
+      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/jaisheel.jpeg" width="250"><br />
+      <b>Jai Sheel Bhasker Paladugu</b><br />
+      <i>AI / Machine Learning Engineer</i><br />
+      <a href="mailto:student pace email id">jp03982n@pace.edu</a>
     </td>
     <td align="center" valign="center">
       <img src="Link to your teammate photo on github" width="250"><br />
