@@ -14,7 +14,7 @@ Your Project Description goes here.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="10">
   <tr>
     <td align="center" valign="center">
-      <img src="Link to your teammate photo on github" width="250"><br />
+      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/sharvanikadarla.jpeg" width="250"><br />
       <b>Sharvani Kadarla</b><br />
       <i>Project Manager & Software Developer</i><br />
       <a href="mailto:student pace email id">sk10362n@pace.edu</a>
