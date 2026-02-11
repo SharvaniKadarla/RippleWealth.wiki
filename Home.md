@@ -29,7 +29,7 @@ Your Project Description goes here.
 
   <tr>
     <td align="center" valign="center">
-      <img src="Link to your teammate photo on github" width="250"><br />
+      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/deepalisawant.jpeg" width="250"><br />
       <b>Deepali Sawant</b><br />
       <i>Frontend & Visualization Engineer</i><br />
       <a href="mailto:student pace email id">ds83110n@pace.edu</a>
