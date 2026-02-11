@@ -21,24 +21,24 @@ Your Project Description goes here.
     </td>
     <td align="center" valign="center">
       <img src="Link to your teammate photo on github" width="250"><br />
-      <b>Student name</b><br />
-      <i>Role name</i><br />
-      <a href="mailto:student pace email id">student pace email id</a>
+      <b>Jai Sheel Bhasker Paladugu</b><br />
+      <i>AI / Machine Learning Engineer</i><br />
+      <a href="mailto:student pace email id">jp03982n@pace.edu</a>
     </td>
   </tr>
 
   <tr>
     <td align="center" valign="center">
       <img src="Link to your teammate photo on github" width="250"><br />
-      <b>Student name</b><br />
-      <i>Role name</i><br />
-      <a href="mailto:student pace email id">student pace email id</a>
+      <b>Deepali Sawant</b><br />
+      <i>Frontend & Visualization Engineer</i><br />
+      <a href="mailto:student pace email id">ds83110n@pace.edu</a>
     </td>
     <td align="center" valign="center">
       <img src="Link to your teammate photo on github" width="250"><br />
-      <b>Student name</b><br />
+      <b>Ashish Reddy Majjigapu</b><br />
       <i>Role name</i><br />
-      <a href="mailto:student pace email id">student pace email id</a>
+      <a href="mailto:student pace email id">am37448n@pace.edu</a>
     </td>
   </tr>
 </table>
@@ -66,7 +66,7 @@ For icons please refer - https://devicon.dev
 
 
 #### Sprint 0
-**Dates:** [Start Date] - [End Date]  
+**Dates:** Jan 28, 2026 - Feb 17, 2026
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video]()
