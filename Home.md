@@ -35,7 +35,7 @@ Your Project Description goes here.
       <a href="mailto:student pace email id">jp03982n@pace.edu</a>
     </td>
     <td align="center" valign="center">
-      <img src="Link to your teammate photo on github" width="250"><br />
+      <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/ashishreddy.jpeg" width="250"><br />
       <b>Ashish Reddy Majjigapu</b><br />
       <i>Role name</i><br />
       <a href="mailto:student pace email id">am37448n@pace.edu</a>
