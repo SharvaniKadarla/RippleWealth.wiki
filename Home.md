@@ -56,7 +56,7 @@ The key features of the RippleWealth platform include:
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/SharvaniKadarla/RippleWealth/main/TeamPhotos/ashishreddy.jpeg" width="250"><br />
       <b>Ashish Reddy Majjigapu</b><br />
-      <i>Role name</i><br />
+      <i>Backend & Data Engineering Lead</i><br />
       <a href="mailto:student pace email id">am37448n@pace.edu</a>
     </td>
   </tr>
