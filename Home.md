@@ -5,7 +5,26 @@ Pace University – MS in Computer Science Capstone (CS691)
 
 ## Project Description
 
-Your Project Description goes here.
+### Project Overview
+The RippleWealth platform is an AI-driven investment risk intelligence system designed to detect early risk signals from real-world disruption events — including weather incidents, supply chain delays, labor strikes, and logistics disturbances — before they are reflected in stock prices. The primary objective of the platform is to move beyond reactive price-based analysis and instead provide anticipatory, data-driven portfolio risk insights.
+
+RippleWealth uses a multi-agent AI architecture and Large Language Model (LLM)–based causal reasoning to trace how small external events can propagate across industries and impact publicly traded companies and investor portfolios. The system delivers explainable insights through interactive Knowledge Graph visualizations and portfolio risk metrics, enabling users to understand, evaluate, and proactively manage their investment risk exposure.
+
+### Key Features
+
+The key features of the RippleWealth platform include:
+
+* **Early disruption signal detection:** Monitors non-financial real-world events such as weather, logistics, and labor news as early risk indicators.
+
+* **AI-based causal chain analysis:** Uses multi-agent AI and LLM reasoning to simulate how disruption events cascade across industries and companies.
+
+* **Portfolio risk exposure mapping:** Connects detected events directly to affected companies and user portfolios.
+
+* **Interactive Knowledge Graph visualization:** Displays event-to-company-to-portfolio relationships in an explainable visual format.
+
+* **Risk metrics and stress testing:** Calculates risk indicators such as Value-at-Risk (VaR) and supports scenario-based portfolio stress analysis.
+
+* **Explainable AI insights:** Provides transparent reasoning paths instead of black-box predictions.
 
 ***
 
