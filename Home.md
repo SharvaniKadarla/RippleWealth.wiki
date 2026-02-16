@@ -103,6 +103,10 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 1. [Sprint 0 - Deliverable 1 Completed Tasks](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%200%20Completed%20Tasks.pdf)
 
+### Retrospectives
+
+1. [Sprint 0 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%200%20Retrospective.pdf)
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
