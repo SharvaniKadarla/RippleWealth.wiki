@@ -113,8 +113,8 @@ The RippleWealth web application will be implemented as an end-to-end system for
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Persona%201.pdf)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Persona%202.pdf)
 <br/>
-[Persona 3]()
+[Persona 3](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Persona%203.pdf)
