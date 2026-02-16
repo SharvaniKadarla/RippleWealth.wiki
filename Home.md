@@ -104,7 +104,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
