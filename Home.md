@@ -94,7 +94,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 **Dates:** Jan 28, 2026 - Feb 17, 2026
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]()
+1. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
