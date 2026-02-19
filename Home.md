@@ -94,7 +94,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 **Dates:** Jan 28, 2026 - Feb 17, 2026
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/Ge0O40eYzMI?si=ZoPUD7J-x9ESFIhJ)
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/Ge0O40eYzMI?si=ZoPUD7J-x9ESFIhJ) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%200/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
