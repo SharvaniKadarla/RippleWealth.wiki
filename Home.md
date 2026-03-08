@@ -131,7 +131,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+[Conceptual Architecture Diagram]() | [Sequence Diagram]()
 
 ***
 
