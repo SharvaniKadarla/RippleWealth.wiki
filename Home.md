@@ -154,4 +154,4 @@ The RippleWealth web application will be implemented as an end-to-end system for
 [View Acceptance Criteria as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Acceptance%20Criteria/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Acceptance%20Criteria/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
