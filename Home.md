@@ -108,7 +108,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 ### Presentations (Sprint Reviews)
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/Ge0O40eYzMI?si=ZoPUD7J-x9ESFIhJ) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%200/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Sprint%201%20Deliverable%202%20Presentation.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Sprint%201%20Deliverable%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Click here to download mp4 File</a>
 
 
