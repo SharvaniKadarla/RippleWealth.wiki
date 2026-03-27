@@ -104,11 +104,11 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ## CS691 - Spring 2026 Deliverables
 
+### Presentations (Sprint Reviews)
 
 #### Sprint 0
 **Dates:** Jan 28, 2026 - Feb 17, 2026
 
-### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/Ge0O40eYzMI?si=P4-2cxFwSmFo7wt1) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%200/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
@@ -117,7 +117,6 @@ The RippleWealth web application will be implemented as an end-to-end system for
 #### Sprint 1
 **Dates:** Feb 24, 2026 - Mar 10, 2026
 
-### Presentations (Sprint Reviews)
 2. [Watch Deliverable 2 Presentation Video - Part 1](https://youtu.be/oQm7FK7DykU?si=wnFr_GEGWOFQJ0jn) | [Watch Deliverable 2 Presentation Video - Part 2](https://youtu.be/BOZpqIWgh-U?si=5F3SBgQHPlXt1VoC) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%201/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Sprint%201%20Deliverable%202%20Presentation.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Sprint%201%20Deliverable%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
@@ -127,7 +126,6 @@ The RippleWealth web application will be implemented as an end-to-end system for
 #### Sprint 2
 **Dates:** Mar 11, 2026 - Apr 08, 2026
 
-### Presentations (Sprint Reviews)
 3. [Watch Deliverable 3 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
