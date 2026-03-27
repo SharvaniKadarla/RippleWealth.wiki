@@ -89,6 +89,18 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ***
 
+## RippleWealth Final Application Artifacts
+
+
+### Application Manuals
+
+#### RippleWealth Technical Paper
+
+[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+
+
+***
+
 
 ## CS691 - Spring 2026 Deliverables
 
