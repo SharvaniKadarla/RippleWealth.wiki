@@ -166,11 +166,11 @@ The RippleWealth web application will be implemented as an end-to-end system for
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1 - Ethan Miller](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Persona%201.pdf)
+[Persona 1 - Ethan Miller](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%201.pdf)
 <br/>
-[Persona 2 - Sophia Chen](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Persona%202.pdf)
+[Persona 2 - Sophia Chen](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%202.pdf)
 <br/>
-[Persona 3 - Carlos Ramirez](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%201/Persona%203.pdf)
+[Persona 3 - Carlos Ramirez](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%203.pdf)
 
 
 ### User Stories
