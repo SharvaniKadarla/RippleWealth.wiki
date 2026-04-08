@@ -141,7 +141,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 1. [Sprint 0 - Deliverable 1 Completed Tasks](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%200%20Completed%20Tasks.pdf)
 2. [Sprint 1 - Deliverable 2 Burndown Chart and Completed Tasks](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
-3. [Sprint 2 - Deliverable 3 Burndown Chart and Completed Tasks]()
+3. [Sprint 2 - Deliverable 3 Burndown Chart and Completed Tasks](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
 ### Retrospectives
 
