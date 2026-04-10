@@ -130,7 +130,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 #### Sprint 2
 **Dates:** Mar 11, 2026 - Apr 08, 2026
 
-3. [Watch Deliverable 3 Presentation Video]() | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%202/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
+3. [Watch Deliverable 3 Presentation Video](https://youtu.be/LSzONA_efdw?si=wn9gwky9RLGOSJhr) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%202/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Sprint%202%20Deliverable%203%20Presentation.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Sprint%202%20Deliverable%203%20Presentation.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
