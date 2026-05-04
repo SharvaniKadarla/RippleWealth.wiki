@@ -67,8 +67,27 @@ The key features of the RippleWealth platform include:
 
 ## Project Design
 
-
 The RippleWealth web application will be implemented as an end-to-end system for portfolio risk analysis and event impact modeling. First, financial, market, and event datasets will be collected, cleaned, and stored in structured databases. The backend, developed with FastAPI, will handle data access, risk calculations, and scenario simulations, ensuring scalability and performance. The AI and analytics layer will construct causal graphs to model butterfly-effect propagation of events across companies and sectors, and employ AI models along with LLMs to generate explainable insights for portfolio management. Finally, the frontend layer, built using Streamlit or web frameworks, will provide interactive dashboards, visualizations of portfolio risk, and knowledge graph representations of event impact, enabling users to make informed decisions. The system will be fully integrated, allowing smooth data flow from ingestion to visualization, with a modular design for maintainability and extensibility.
+
+### 1. System Architecture Diagram
+
+![System Architecture](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Diagrams/System%20Architecture%20Diagram.png)
+
+### 2. Context Diagram
+
+![Context Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Diagrams/Context%20Diagram.png)
+
+### 3. Sequence Diagram
+
+![Sequence Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Diagrams/Sequence%20Diagram.png)
+
+### 4. State Diagram
+
+![State Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Diagrams/State%20Diagram.png)
+
+### 5. Database Schema Diagram
+
+![Database Schema](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Diagrams/Database%20Schema%20Diagram.png)
 
 ***
 
