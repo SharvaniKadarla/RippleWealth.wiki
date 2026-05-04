@@ -201,7 +201,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ### Diagrams
 
-[System Architecture Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Diagrams/System%20Architecture%20Diagram.png) | [Sequence Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Diagrams/Sequence%20Diagram.png) | [Context Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Diagrams/Context%20Diagram.png) | [State Diagram](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Diagrams/State%20Diagram.png)
+[System Architecture Diagram]() | [Sequence Diagram]() | [Context Diagram]() | [State Diagram]() | [Database Schema Diagram]()
 
 ***
 
@@ -209,11 +209,11 @@ The RippleWealth web application will be implemented as an end-to-end system for
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1 - Ethan Miller](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%201.pdf)
+[Persona 1 - Ethan Miller](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Persona%201.pdf)
 <br/>
-[Persona 2 - Sophia Chen](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%202.pdf)
+[Persona 2 - Sophia Chen](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Persona%202.pdf)
 <br/>
-[Persona 3 - Carlos Ramirez](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%202/Persona%203.pdf)
+[Persona 3 - Carlos Ramirez](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Persona%203.pdf)
 
 
 ### User Stories
