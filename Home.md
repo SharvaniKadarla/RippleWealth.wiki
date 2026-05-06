@@ -133,7 +133,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 #### RippleWealth Technical Paper
 
-[View Technical Paper as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Technical%20Paper/RippleWealth%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 
 ***
