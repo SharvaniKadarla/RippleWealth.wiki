@@ -190,7 +190,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 1. [Sprint 0 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%200%20Retrospective.pdf)
 2. [Sprint 1 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%201%20Retrospective.pdf)
 3. [Sprint 2 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%202%20Retrospective.pdf)
-4. [Sprint 3 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%202%20Retrospective.pdf)
+4. [Sprint 3 Retrospective](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%203%20Retrospective.pdf)
 
 ### Team Working Agreement
 
