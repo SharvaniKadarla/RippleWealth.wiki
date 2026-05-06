@@ -129,7 +129,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 #### API Documentation
 
-[View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
+[View API Documentation]() | [View API Documentation as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### RippleWealth Technical Paper
 
