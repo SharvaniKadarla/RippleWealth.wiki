@@ -125,7 +125,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 #### Deployment Manual
 
-[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+[View Deployment Manual]() | [View Deployment Manual as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### API Documentation
 
