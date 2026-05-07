@@ -125,11 +125,11 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 #### Deployment Manual
 
-[View Deployment Manual]() | [View Deployment Manual as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
+[View Deployment Manual](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.pdf) | [View Deployment Manual as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/RippleWealth%20Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### API Documentation
 
-[View API Documentation]() | [View API Documentation as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
+[View API Documentation](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | [View API Documentation as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### RippleWealth Technical Paper
 
@@ -174,7 +174,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 **Dates:** Apr 08, 2026 - May 06, 2026
 
 4. [Watch Deliverable 4 Presentation Video](https://youtu.be/4VEbwIzPlLQ) | <a id="raw-url" href="https://github.com/SharvaniKadarla/RippleWealth/tree/main/ProjectDocs/Sprint%203/Presentation%20Video%20Recordings">Click here to download mp4 File</a>
-<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/SharvaniKadarla/RippleWealth/blob/main/ProjectDocs/Sprint%203/Sprint%203%20Deliverable%204%20Presentation.pdf)
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch MVP Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
 
