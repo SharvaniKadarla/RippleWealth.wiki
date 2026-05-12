@@ -119,7 +119,7 @@ The RippleWealth web application will be implemented as an end-to-end system for
 
 ### Final MVP Demo
 
-[Watch Project Name MVP Demo]()
+[Watch Project Name MVP Demo](https://youtu.be/kTGQj9Y4vWo?si=HbqMUV6RYidhvgRp)
 
 ### Application Manuals
 
